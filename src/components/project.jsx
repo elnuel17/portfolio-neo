@@ -26,6 +26,15 @@ const projectDetails = {
         desc: "Melakukan penelitian menggunakan algoritma K-Means Clustering dan Metode Elbow untuk mengelompokkan serta memetakan tingkat kerawanan kejahatan berdasarkan data kriminalitas di Kota Makassar.",
         tech: "Python · HTML/CSS",
       },
+      {
+        src: "/experience/perkopian_1.png",
+        images: ["/experience/perkopian_1.png", "/experience/perkopian_2.png"],
+        fileUrl: "https://perkopian-steel.vercel.app",
+        title: "Perkopian — Full-Stack Coffee Shop & POS Web App",
+        subtitle: "2026 - 2026",
+        desc: "Membangun aplikasi web pemesanan dan manajemen operasional kedai kopi berbasis Next.js dan Laravel. Dilengkapi katalog menu dinamis, pembayaran QRIS dengan konfirmasi struk otomatis via WhatsApp, serta panel admin terintegrasi.",
+        tech: "Next.js · Laravel · MySQL",
+      },
     ],
   },
   Certification: {
@@ -206,8 +215,29 @@ const projects = [
 export default function Projects() {
   const [activeModal, setActiveModal] = useState(null);
   const [selectedImage, setSelectedImage] = useState(null);
+  const [cardImageIndexes, setCardImageIndexes] = useState({});
 
   const selectedData = activeModal ? projectDetails[activeModal] : null;
+
+  const handleCardSlide = (e, idx, total, direction) => {
+    e.stopPropagation();
+    setCardImageIndexes((prev) => {
+      const current = prev[idx] || 0;
+      const next = (current + direction + total) % total;
+      return { ...prev, [idx]: next };
+    });
+  };
+
+  const handleModalSlide = (direction) => {
+    if (!selectedImage || !selectedImage.images) return;
+    const total = selectedImage.images.length;
+    const nextIdx = (selectedImage.currentIndex + direction + total) % total;
+    setSelectedImage({
+      ...selectedImage,
+      src: selectedImage.images[nextIdx],
+      currentIndex: nextIdx,
+    });
+  };
 
   return (
     <motion.section
@@ -267,7 +297,10 @@ export default function Projects() {
               viewport={{ once: true }}
               transition={{ delay: 0.2 + i * 0.1, duration: 0.5 }}
               whileHover={{ scale: 1.03, rotate: 0 }}
-              onClick={() => setActiveModal(project.keyName)}
+              onClick={() => {
+                setCardImageIndexes({});
+                setActiveModal(project.keyName);
+              }}
               className={`border-4 border-black rounded-2xl p-7 shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:shadow-[12px_12px_0px_0px_rgba(0,0,0,1)] transition-all duration-200 cursor-pointer flex flex-col justify-between relative ${project.rotate}`}
               style={{ backgroundColor: project.color }}
             >
@@ -434,83 +467,121 @@ export default function Projects() {
                 ) : (
                   /* TAMPILAN 2: GRID 2 KOLOM NEO-BRUTALIST CARDS */
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    {selectedData.items.map((item, idx) => (
-                      <div
-                        key={idx}
-                        className="bg-white border-3 border-black rounded-xl overflow-hidden shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-1 hover:shadow-[9px_9px_0px_0px_rgba(0,0,0,1)] transition-all flex flex-col justify-between"
-                      >
-                        <div>
-                          {/* MINI CARD HEADER BAR */}
-                          <div
-                            className="px-4 py-2 border-b-3 border-black flex items-center justify-between"
-                            style={{ backgroundColor: selectedData.accentColor }}
-                          >
-                            <span
-                              className="text-xs font-black tracking-wider uppercase"
-                              style={{ color: selectedData.badgeColor }}
-                            >
-                              #{String(idx + 1).padStart(2, "0")}
-                            </span>
-                            <span className="bg-white text-black border-2 border-black text-[11px] font-black px-2.5 py-0.5 rounded shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">
-                              {item.subtitle}
-                            </span>
-                          </div>
+                    {selectedData.items.map((item, idx) => {
+                      const itemImages = item.images || [item.src];
+                      const currentImgIdx = cardImageIndexes[idx] || 0;
+                      const activeSrc = itemImages[currentImgIdx];
 
-                          {/* PREVIEW GAMBAR / SERTIFIKAT */}
-                          <div
-                            onClick={() =>
-                              setSelectedImage({
-                                src: item.src,
-                                title: item.title,
-                                tag: item.subtitle,
-                              })
-                            }
-                            className="w-full h-48 bg-[#f8f6f0] border-b-3 border-black p-3 overflow-hidden relative cursor-pointer group flex items-center justify-center"
-                          >
-                            <img
-                              src={item.src}
-                              alt={item.title}
-                              className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
-                            />
-                            <div className="absolute inset-0 bg-black/25 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                              <span className="bg-[#FFED47] text-black border-2 border-black font-black text-xs px-3 py-1.5 rounded-lg shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]">
-                                🔍 PREVIEW IMAGE
+                      return (
+                        <div
+                          key={idx}
+                          className="bg-white border-3 border-black rounded-xl overflow-hidden shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-1 hover:shadow-[9px_9px_0px_0px_rgba(0,0,0,1)] transition-all flex flex-col justify-between"
+                        >
+                          <div>
+                            {/* MINI CARD HEADER BAR */}
+                            <div
+                              className="px-4 py-2 border-b-3 border-black flex items-center justify-between"
+                              style={{ backgroundColor: selectedData.accentColor }}
+                            >
+                              <span
+                                className="text-xs font-black tracking-wider uppercase"
+                                style={{ color: selectedData.badgeColor }}
+                              >
+                                #{String(idx + 1).padStart(2, "0")}
                               </span>
+                              <span className="bg-white text-black border-2 border-black text-[11px] font-black px-2.5 py-0.5 rounded shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">
+                                {item.subtitle}
+                              </span>
+                            </div>
+
+                            {/* PREVIEW GAMBAR / SERTIFIKAT */}
+                            <div
+                              onClick={() =>
+                                setSelectedImage({
+                                  src: activeSrc,
+                                  images: itemImages.length > 1 ? itemImages : null,
+                                  currentIndex: currentImgIdx,
+                                  title: item.title,
+                                  tag: item.subtitle,
+                                })
+                              }
+                              className="w-full h-48 bg-[#f8f6f0] border-b-3 border-black p-3 overflow-hidden relative cursor-pointer group flex items-center justify-center"
+                            >
+                              <img
+                                src={activeSrc}
+                                alt={item.title}
+                                className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
+                              />
+
+                              <div className="absolute inset-0 bg-black/25 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center pointer-events-none">
+                                <span className="bg-[#FFED47] text-black border-2 border-black font-black text-xs px-3 py-1.5 rounded-lg shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]">
+                                  🔍 PREVIEW IMAGE
+                                </span>
+                              </div>
+
+                              {/* TOMBOL SLIDER JIKA GAMBAR LEBIH DARI 1 */}
+                              {itemImages.length > 1 && (
+                                <>
+                                  <button
+                                    type="button"
+                                    onClick={(e) =>
+                                      handleCardSlide(e, idx, itemImages.length, -1)
+                                    }
+                                    aria-label="Previous Image"
+                                    className="absolute left-2.5 top-1/2 -translate-y-1/2 bg-white text-black border-2 border-black w-7 h-7 rounded-lg font-black text-xs shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:bg-[#FFED47] flex items-center justify-center z-10 cursor-pointer"
+                                  >
+                                    ◀
+                                  </button>
+                                  <button
+                                    type="button"
+                                    onClick={(e) =>
+                                      handleCardSlide(e, idx, itemImages.length, 1)
+                                    }
+                                    aria-label="Next Image"
+                                    className="absolute right-2.5 top-1/2 -translate-y-1/2 bg-white text-black border-2 border-black w-7 h-7 rounded-lg font-black text-xs shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:bg-[#FFED47] flex items-center justify-center z-10 cursor-pointer"
+                                  >
+                                    ▶
+                                  </button>
+                                  <span className="absolute bottom-2 right-2.5 bg-black text-[#FFED47] border border-black text-[10px] font-black px-2 py-0.5 rounded z-10">
+                                    {currentImgIdx + 1} / {itemImages.length}
+                                  </span>
+                                </>
+                              )}
+                            </div>
+
+                            {/* KONTEN TEKS */}
+                            <div className="p-5">
+                              <h4 className="text-lg font-black text-black uppercase leading-snug mb-2">
+                                {item.title}
+                              </h4>
+                              <p className="text-xs font-bold text-gray-700 leading-relaxed">
+                                {item.desc}
+                              </p>
                             </div>
                           </div>
 
-                          {/* KONTEN TEKS */}
-                          <div className="p-5">
-                            <h4 className="text-lg font-black text-black uppercase leading-snug mb-2">
-                              {item.title}
-                            </h4>
-                            <p className="text-xs font-bold text-gray-700 leading-relaxed">
-                              {item.desc}
-                            </p>
+                          {/* FOOTER CARD (TECH BADGE & LIVE DEMO / CREDENTIAL) */}
+                          <div className="px-5 pb-5 pt-2 flex flex-wrap items-center justify-between gap-3">
+                            <span className="bg-[#f4efe6] text-black border-2 border-black text-[11px] font-extrabold px-2.5 py-1 rounded">
+                              {item.tech}
+                            </span>
+
+                            {item.fileUrl && (
+                              <a
+                                href={item.fileUrl}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="bg-[#00FF94] text-black border-2 border-black text-xs font-black px-3.5 py-1.5 rounded-lg shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] hover:bg-[#FFED47] hover:translate-y-0.5 transition-all inline-flex items-center gap-1.5"
+                              >
+                                {activeModal === "Certification"
+                                  ? "📄 View Credential ↗"
+                                  : "🌐 Live Demo ↗"}
+                              </a>
+                            )}
                           </div>
                         </div>
-
-                        {/* FOOTER CARD (TECH BADGE & LIVE DEMO / CREDENTIAL) */}
-                        <div className="px-5 pb-5 pt-2 flex flex-wrap items-center justify-between gap-3">
-                          <span className="bg-[#f4efe6] text-black border-2 border-black text-[11px] font-extrabold px-2.5 py-1 rounded">
-                            {item.tech}
-                          </span>
-
-                          {item.fileUrl && (
-                            <a
-                              href={item.fileUrl}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="bg-[#00FF94] text-black border-2 border-black text-xs font-black px-3.5 py-1.5 rounded-lg shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] hover:bg-[#FFED47] hover:translate-y-0.5 transition-all inline-flex items-center gap-1.5"
-                            >
-                              {activeModal === "Certification"
-                                ? "📄 View Credential ↗"
-                                : "🌐 Live Demo ↗"}
-                            </a>
-                          )}
-                        </div>
-                      </div>
-                    ))}
+                      );
+                    })}
                   </div>
                 )}
               </div>
@@ -552,12 +623,36 @@ export default function Projects() {
                   alt={selectedImage.title}
                   className="w-full h-full max-h-[70vh] object-contain"
                 />
+
+                {/* TOMBOL SLIDER FULLSCREEN JIKA GAMBAR LEBIH DARI 1 */}
+                {selectedImage.images && selectedImage.images.length > 1 && (
+                  <>
+                    <button
+                      type="button"
+                      onClick={() => handleModalSlide(-1)}
+                      aria-label="Previous Fullscreen Image"
+                      className="absolute left-3 top-1/2 -translate-y-1/2 bg-[#FFED47] text-black border-3 border-black w-10 h-10 rounded-xl font-black text-base shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] hover:bg-white flex items-center justify-center cursor-pointer"
+                    >
+                      ◀
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => handleModalSlide(1)}
+                      aria-label="Next Fullscreen Image"
+                      className="absolute right-3 top-1/2 -translate-y-1/2 bg-[#FFED47] text-black border-3 border-black w-10 h-10 rounded-xl font-black text-base shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] hover:bg-white flex items-center justify-center cursor-pointer"
+                    >
+                      ▶
+                    </button>
+                  </>
+                )}
               </div>
 
               {/* FOOTER INFORMASI FOTO */}
               <div className="w-full mt-4 flex justify-between items-center border-t-3 border-black pt-3 gap-4">
                 <h3 className="text-lg md:text-xl font-black text-black uppercase">
                   {selectedImage.title}
+                  {selectedImage.images &&
+                    ` (${selectedImage.currentIndex + 1}/${selectedImage.images.length})`}
                 </h3>
                 <span className="bg-[#FFED47] text-black border-2 border-black font-black text-xs px-3 py-1 rounded-lg shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] shrink-0">
                   {selectedImage.tag}
