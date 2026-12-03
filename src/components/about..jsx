@@ -199,8 +199,8 @@ export default function About() {
 
               {/* TOMBOL CV */}
               <a
-                href="/cv_nuel2.pdf"
-                download="cv_nuel2.pdf"
+                href="/Cv_nuel2.pdf"
+                download="Cv_nuel2.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-4 py-2 text-xs font-black uppercase tracking-wider border-3 border-[#111111] rounded-lg transition-all duration-150 cursor-pointer bg-[#00FF94] text-[#111111] shadow-[4px_4px_0px_0px_#111111] hover:-translate-y-1 hover:bg-[#00e685] hover:shadow-[6px_6px_0px_0px_#111111] active:translate-y-0 active:shadow-[2px_2px_0px_0px_#111111] inline-flex items-center gap-1.5 ml-auto sm:ml-0"

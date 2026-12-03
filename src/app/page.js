@@ -25,11 +25,9 @@ export default function Home() {
         <Projects />
       </div>
 
-      {/* SECTION CONTACT */}
-      <Contact />
-
-      {/* 4. SECTION SOCIAL MEDIA (Mengarahkan langsung ke bagian Footer) */}
+      {/* 4. SECTION SOCIAL MEDIA (Mencakup Contact + Footer) */}
       <div id="social-media" className="scroll-mt-20">
+        <Contact />
         <Footer />
       </div>
     </main>

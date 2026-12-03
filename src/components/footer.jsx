@@ -88,7 +88,7 @@ export default function Footer() {
                     }}
                 >
                     © 2026 Nu3l.m rights reserved.
-                </motion.p> FD
+                </motion.p> 
 
                 {/* SOCIAL LINKS */}
                 <motion.div

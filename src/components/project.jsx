@@ -8,18 +8,20 @@ const projectDetails = {
     title: "Work & Project Experience",
     badgeBg: "#c85a32",
     badgeColor: "#FFFFFF",
+    accentColor: "#c85a32",
     type: "cards_with_image",
     items: [
       {
         src: "/experience/poto.jpeg",
         title: "Teknisi Poles Mobil",
         subtitle: "2022 - 2022",
-        desc: "Bekerja di Auto Glaze Makassar, Mall Ratu Indah, dengan penempatan di bengkel resmi Toyota Jalan Urip Sumoharjo. Bertanggung jawab melakukan pencucian kendaraan, membersihkan interior menggunakan vacuum cleaner, serta memindahkan kendaraan yang telah selesai diservis untuk diserahkan kembali kepada teknisi. Memperoleh pengalaman dalam perawatan kendaraan serta memahami alur kerja dan prosedur servis di bengkel Toyota.",
+        desc: "Bekerja di Auto Glaze Makassar, Mall Ratu Indah, dengan penempatan di bengkel resmi Toyota Jalan Urip Sumoharjo. Bertanggung jawab melakukan pencucian kendaraan, membersihkan interior menggunakan vacuum cleaner, serta memindahkan kendaraan yang telah selesai diservis untuk diserahkan kembali kepada teknisi.",
         tech: "Detailing · Car Care",
       },
       {
-        src: "/experience/skrip.png",
-        title: "Implementasi K-means clustering dan elbow methode untuk pemetaan zona rawan kejahhatan di kota makassar",
+        src: "/experience/Skripsi.png",
+        fileUrl: "https://elnuel17.github.io/peta-kejahatan-makassar/",
+        title: "Pemetaan Zona Rawan Kejahatan Kota Makassar (K-Means & Elbow)",
         subtitle: "2026 - 2026",
         desc: "Melakukan penelitian menggunakan algoritma K-Means Clustering dan Metode Elbow untuk mengelompokkan serta memetakan tingkat kerawanan kejahatan berdasarkan data kriminalitas di Kota Makassar.",
         tech: "Python · HTML/CSS",
@@ -31,6 +33,7 @@ const projectDetails = {
     title: "Certifications & Badges",
     badgeBg: "#00FF94",
     badgeColor: "#111111",
+    accentColor: "#00FF94",
     type: "cards_with_image",
     items: [
       {
@@ -45,14 +48,14 @@ const projectDetails = {
         src: "/certificates/cer.png",
         fileUrl: "/certificates/Sertifikat_IMANUEL PUTRA KRISTIANG_Pengenalan Data Science dan Pemanfaatannya di Berbagai Sektor.pdf",
         title: "Pengenalan Data Science dan Pemanfaatannya di Berbagai Sektor",
-        subtitle: "Komdigi/ VSGA",
+        subtitle: "Komdigi / VSGA",
         desc: "Mempelajari dasar Data Science, pengolahan data, dan penerapannya untuk menghasilkan informasi yang bermanfaat.",
         tech: "Verified Credential",
       },
       {
         src: "/certificates/xer.png",
         fileUrl: "/certificates/Sertifikat_undefined_Menerapkan rekayasa prompt dengan Azure OpenAI Service (1).pdf",
-        title: "Menerapkan rekayasa prompt dengan Azure OpenAI Service",
+        title: "Menerapkan Rekayasa Prompt dengan Azure OpenAI Service",
         subtitle: "Komdigi / VSGA",
         desc: "Mempelajari teknik penyusunan prompt yang efektif untuk menghasilkan respons AI yang lebih jelas, relevan, dan sesuai kebutuhan.",
         tech: "Verified Credential",
@@ -60,9 +63,33 @@ const projectDetails = {
       {
         src: "/certificates/der.png",
         fileUrl: "/certificates/Sertifikat_undefined_Sistem Manajemen Keamanan Informasi_ Pengenalan Bug Bounty dan Manajemen Kerentanan Sistem.pdf",
-        title: "Sistem Manajemen Keamanan Informasi_ Pengenalan Bug Bounty dan Manajemen Kerentanan Sistem.",
+        title: "Sistem Manajemen Keamanan Informasi: Bug Bounty & Manajemen Kerentanan",
         subtitle: "Komdigi / VSGA",
-        desc: "Mempelajari konsep keamanan informasi, identifikasi kerentanan sistem, serta mekanisme Bug Bounty untuk menjaga keamanan data dan sistem dari ancaman siber.",
+        desc: "Mempelajari konsep keamanan informasi, identifikasi kerentanan sistem, serta mekanisme Bug Bounty untuk menjaga keamanan data dari ancaman siber.",
+        tech: "Verified Credential",
+      },
+      {
+        src: "/certificates/cer2.png",
+        fileUrl: "/certificates/Sertifikat_IMANUEL PUTRA KRISTIANG_Associate Data Scientist + Python - Nasional.pdf",
+        title: "Associate Data Scientist + Python - Nasional",
+        subtitle: "Komdigi / VSGA",
+        desc: "Mempelajari dasar-dasar Data Science menggunakan bahasa pemrograman Python, mulai dari pengolahan data, analisis data, hingga menghasilkan insight dari kumpulan data.",
+        tech: "Verified Credential",
+      },
+      {
+        src: "/certificates/supervisor.png",
+        fileUrl: "/certificates/Sertifikat_IMANUEL PUTRA KRISTIANG_Data Scientist Supervisor - Nasional.pdf",
+        title: "Data Scientist Supervisor - Nasional",
+        subtitle: "Komdigi / VSGA",
+        desc: "Pelatihan 20 jam mencakup pengolahan dan analisis data, perancangan strategi model, penerapan pemodelan, serta evaluasi hasil untuk mendukung pengambilan keputusan.",
+        tech: "Verified Credential",
+      },
+      {
+        src: "/certificates/dex.png",
+        fileUrl: "/certificates/Sertifikat_IMANUEL PUTRA KRISTIANG_Pengenalan Dasar Artificial Intelligence - DEX - Google - Nasional.pdf",
+        title: "Pengenalan Dasar Artificial Intelligence - DEX - Google",
+        subtitle: "Komdigi / VSGA",
+        desc: "Pelatihan 9 jam mencakup pemahaman cara kerja AI, penggunaan berbagai fitur AI, penyusunan dan pengembangan prompt, serta penerapan AI secara bertanggung jawab.",
         tech: "Verified Credential",
       },
     ],
@@ -72,6 +99,7 @@ const projectDetails = {
     title: "Photo Showcase",
     badgeBg: "#FF5C8D",
     badgeColor: "#FFFFFF",
+    accentColor: "#FF5C8D",
     type: "gallery_grid",
     images: [
       { src: "/gallery/asisi.jpg", title: "My Style", tag: "Event" },
@@ -81,10 +109,11 @@ const projectDetails = {
     ],
   },
   Design: {
-    category: "PORTFOLIO DESAIN UI/UX",
+    category: "PORTFOLIO DESAIN GRAFIS & UI/UX",
     title: "Design Showcase & Assets",
     badgeBg: "#4D9DE0",
     badgeColor: "#FFFFFF",
+    accentColor: "#4D9DE0",
     type: "cards_with_image",
     items: [
       {
@@ -92,28 +121,28 @@ const projectDetails = {
         title: "Baju Organisasi",
         subtitle: "Projects Design",
         desc: "Kaos organisasi elegan dengan desain minimalis di depan dan grafis teknologi modern di bagian belakang.",
-        tech: "Figma · System Design",
+        tech: "Graphic Design · Apparel",
       },
       {
         src: "/design/logo.jpeg",
         title: "Logo Donasi Online",
         subtitle: "Projects Design",
-        desc: "Konsep logo berbentuk simbol tak terhingga (infinity) yang melambangkan kebaikan dan kepedulian tanpa batass.",
-        tech: "Prototyping · UX Research",
+        desc: "Konsep logo berbentuk simbol tak terhingga (infinity) yang melambangkan kebaikan dan kepedulian tanpa batas.",
+        tech: "Branding · Logo Design",
       },
       {
         src: "/design/adha.png",
-        title: "Ucapan Selamat Hari Raya",
+        title: "Ucapan Selamat Hari Raya Iduladha",
         subtitle: "Projects Design",
-        desc:"Konten ucapan hari raya bertema Iduladha yang informatif, ringan, dan cocok untuk publikasi di media sosial.",
-        tech: "Prototyping · UX Research",
+        desc: "Konten ucapan hari raya bertema Iduladha yang informatif, ringan, dan cocok untuk publikasi di media sosial.",
+        tech: "Social Media · Poster",
       },
       {
         src: "/design/asss2.png",
-        title: "Ucapan Selamat Hari Raya",
+        title: "Ucapan Selamat Hari Raya Kristiani",
         subtitle: "Projects Design",
         desc: "Poster digital ucapan hari raya Kristiani yang elegan dan siap diunggah untuk media sosial.",
-        tech: "Prototyping · UX Research",
+        tech: "Social Media · Poster",
       },
     ],
   },
@@ -139,7 +168,7 @@ const projects = [
     category: "TRAINING & CERTIFICATION",
     title: "Certificates",
     desc: "Daftar sertifikasi profesional dan pencapaian keahlian teknis.",
-    tech: ["Kominfo", "Microsoft"],
+    tech: ["Kominfo", "Komdigi", "Google"],
     color: "#00FF94",
     textColor: "#111111",
     badgeBg: "#FF5C8D",
@@ -165,7 +194,7 @@ const projects = [
     category: "CREATION",
     title: "Design",
     desc: "Menampilkan berbagai karya kreatif dalam bidang desain grafis dan visual.",
-    tech: ["Phtoshop"],
+    tech: ["Photoshop", "Canva"],
     color: "#4D9DE0",
     textColor: "#FFFFFF",
     badgeBg: "#FFED47",
@@ -181,8 +210,8 @@ export default function Projects() {
   const selectedData = activeModal ? projectDetails[activeModal] : null;
 
   return (
-    <motion.section 
-      id="projects" 
+    <motion.section
+      id="projects"
       initial={{ opacity: 0, y: 40 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.2 }}
@@ -190,7 +219,7 @@ export default function Projects() {
       className="min-h-screen py-24 px-8 bg-[#FFED47] border-b-4 border-black relative overflow-hidden font-mono flex items-center justify-center scroll-mt-20"
     >
       {/* ELEMEN HIASAN BACKGROUND NEUBRUTALISM */}
-      <motion.div 
+      <motion.div
         initial={{ scale: 0, rotate: 0 }}
         whileInView={{ scale: 1, rotate: -3 }}
         viewport={{ once: true }}
@@ -200,13 +229,15 @@ export default function Projects() {
         ⚡ EXPLORE MY WORKS
       </motion.div>
 
-      <div className="absolute top-20 left-16 text-4xl font-black select-none opacity-100" style={{ color: "#FF5C8D", transform: "rotate(-15deg)" }}>
+      <div
+        className="absolute top-20 left-16 text-4xl font-black select-none opacity-100"
+        style={{ color: "#FF5C8D", transform: "rotate(-15deg)" }}
+      >
         ✦ ✦
       </div>
 
       {/* KONTEN UTAMA */}
       <div className="max-w-5xl w-full mx-auto relative z-20">
-
         {/* HEADER SECTION */}
         <motion.div
           initial={{ opacity: 0, x: -30 }}
@@ -226,7 +257,7 @@ export default function Projects() {
           </div>
         </motion.div>
 
-        {/* GRID CARDS */}
+        {/* GRID CARDS UTAMA */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10">
           {projects.map((project, i) => (
             <motion.div
@@ -242,9 +273,12 @@ export default function Projects() {
             >
               <div>
                 <div className="flex justify-between items-center mb-6">
-                  <span 
+                  <span
                     className="border-2 border-black px-3 py-1 text-xs font-black rounded-full shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]"
-                    style={{ backgroundColor: project.badgeBg, color: project.badgeColor }}
+                    style={{
+                      backgroundColor: project.badgeBg,
+                      color: project.badgeColor,
+                    }}
                   >
                     {project.category}
                   </span>
@@ -253,14 +287,14 @@ export default function Projects() {
                   </span>
                 </div>
 
-                <h3 
+                <h3
                   className="text-3xl font-black uppercase mb-3 tracking-wide"
                   style={{ color: project.textColor }}
                 >
                   {project.title}
                 </h3>
-                
-                <p 
+
+                <p
                   className="text-sm font-bold mb-6 leading-relaxed opacity-90"
                   style={{ color: project.textColor }}
                 >
@@ -271,7 +305,7 @@ export default function Projects() {
               <div>
                 <div className="flex flex-wrap gap-2 mb-6">
                   {project.tech.map((t) => (
-                    <span 
+                    <span
                       key={t}
                       className="bg-white text-black border-2 border-black px-2.5 py-0.5 text-xs font-extrabold rounded shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]"
                     >
@@ -292,130 +326,194 @@ export default function Projects() {
             </motion.div>
           ))}
         </div>
-
       </div>
 
-      {/* MODAL POP-UP UTAMA */}
+      {/* MODAL POP-UP UTAMA (UPGRADED UI) */}
       <AnimatePresence>
         {activeModal && selectedData && (
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 flex items-center justify-center p-6"
+            className="fixed inset-0 bg-black/75 backdrop-blur-sm z-50 flex items-center justify-center p-4 md:p-6"
             onClick={() => setActiveModal(null)}
           >
             <motion.div
-              initial={{ scale: 0.8, y: 20 }}
+              initial={{ scale: 0.85, y: 24 }}
               animate={{ scale: 1, y: 0 }}
-              exit={{ scale: 0.8, y: 20 }}
+              exit={{ scale: 0.85, y: 24 }}
               transition={{ type: "spring", damping: 25, stiffness: 300 }}
               onClick={(e) => e.stopPropagation()}
-              className="bg-[#f4efe6] border-4 border-black rounded-2xl p-6 md:p-8 max-w-4xl w-full max-h-[85vh] overflow-y-auto shadow-[12px_12px_0px_0px_#FF5C8D] relative"
+              className="bg-[#f4efe6] border-4 border-black rounded-2xl max-w-5xl w-full max-h-[90vh] flex flex-col overflow-hidden shadow-[14px_14px_0px_0px_#000000] relative"
             >
-              {/* TOMBOL CLOSE */}
-              <button
-                onClick={() => setActiveModal(null)}
-                className="absolute top-4 right-4 bg-[#FF5C8D] text-white border-2 border-black font-black w-10 h-10 rounded-xl shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] hover:translate-y-0.5 transition-all flex items-center justify-center text-lg cursor-pointer z-10"
-              >
-                ✕
-              </button>
+              {/* TOP WINDOW HEADER BAR (STICKY & RAPI) */}
+              <div className="bg-black text-white px-5 py-3 border-b-4 border-black flex items-center justify-between shrink-0">
+                <div className="flex items-center gap-2">
+                  <span className="w-3.5 h-3.5 rounded-full bg-[#FF5C8D] border border-white/40 inline-block" />
+                  <span className="w-3.5 h-3.5 rounded-full bg-[#FFED47] border border-white/40 inline-block" />
+                  <span className="w-3.5 h-3.5 rounded-full bg-[#00FF94] border border-white/40 inline-block" />
+                  <span className="ml-2 text-xs font-black tracking-widest uppercase text-[#FFED47]">
+                    DIRECTORY // {activeModal.toUpperCase()} (
+                    {selectedData.type === "gallery_grid"
+                      ? selectedData.images.length
+                      : selectedData.items.length}{" "}
+                    ITEMS)
+                  </span>
+                </div>
 
-              {/* HEADER POPUP */}
-              <div className="mb-6">
-                <span 
-                  className="border-2 border-black text-xs font-black px-3 py-1 rounded shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] uppercase"
-                  style={{ backgroundColor: selectedData.badgeBg, color: selectedData.badgeColor }}
+                <button
+                  onClick={() => setActiveModal(null)}
+                  aria-label="Close Modal"
+                  className="bg-[#FF5C8D] text-white border-2 border-white font-black w-8 h-8 rounded-lg hover:bg-white hover:text-black transition-colors flex items-center justify-center text-sm cursor-pointer"
                 >
-                  {selectedData.category}
-                </span>
-                <h3 className="text-4xl font-black text-black uppercase mt-2">
-                  {selectedData.title}<span className="text-[#FF5C8D]">.</span>
-                </h3>
+                  ✕
+                </button>
               </div>
 
-              {/* TAMPILAN 1: GALERI GRID */}
-              {selectedData.type === "gallery_grid" ? (
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                  {selectedData.images.map((img, idx) => (
-                    <div
-                      key={idx}
-                      onClick={() => setSelectedImage(img)}
-                      className="bg-white border-3 border-black rounded-xl p-3 shadow-[5px_5px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-1 transition-all cursor-pointer group"
+              {/* BODY MODAL (SCROLLABLE) */}
+              <div className="p-6 md:p-8 overflow-y-auto">
+                {/* JUDUL MODAL */}
+                <div className="mb-8 border-b-4 border-black pb-5 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                  <div>
+                    <span
+                      className="border-2 border-black text-xs font-black px-3 py-1 rounded shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] uppercase inline-block"
+                      style={{
+                        backgroundColor: selectedData.badgeBg,
+                        color: selectedData.badgeColor,
+                      }}
                     >
-                      <div className="w-full h-48 bg-gray-200 rounded-lg border-2 border-black overflow-hidden relative">
-                        <img
-                          src={img.src}
-                          alt={img.title}
-                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                        />
-                        <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                          <span className="bg-white text-black border-2 border-black font-black text-xs px-3 py-1 rounded-lg shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">
-                            🔍 CLICK TO ZOOM
-                          </span>
-                        </div>
-                      </div>
-                      <div className="mt-3 flex justify-between items-center">
-                        <h4 className="font-black text-black text-sm">{img.title}</h4>
-                        <span className="bg-[#FFED47] text-black border border-black text-[10px] font-extrabold px-2 py-0.5 rounded">
-                          {img.tag}
-                        </span>
-                      </div>
-                    </div>
-                  ))}
+                      {selectedData.category}
+                    </span>
+                    <h3 className="text-3xl md:text-5xl font-black text-black uppercase mt-3 leading-none">
+                      {selectedData.title}
+                      <span className="text-[#FF5C8D]">.</span>
+                    </h3>
+                  </div>
+
+                  <span className="bg-white text-black border-2 border-black px-3 py-1.5 rounded-lg text-xs font-black shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] w-fit">
+                    TOTAL:{" "}
+                    {selectedData.type === "gallery_grid"
+                      ? selectedData.images.length
+                      : selectedData.items.length}{" "}
+                    RECORDS
+                  </span>
                 </div>
-              ) : (
-                /* TAMPILAN 2: EXPERIENCE, CERTIFICATION & DESIGN */
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                  {selectedData.items.map((item, idx) => (
-                    <div
-                      key={idx}
-                      className="bg-white border-3 border-black rounded-xl p-4 shadow-[5px_5px_0px_0px_rgba(0,0,0,1)] flex flex-col justify-between"
-                    >
-                      <div>
-                        {/* FITUR CLICK TO ZOOM GAMBAR */}
-                        <div 
-                          onClick={() => setSelectedImage({ src: item.src, title: item.title, tag: item.subtitle })}
-                          className="w-full h-44 bg-gray-200 rounded-lg border-2 border-black overflow-hidden mb-4 relative cursor-pointer group"
-                        >
+
+                {/* TAMPILAN 1: GALERI GRID */}
+                {selectedData.type === "gallery_grid" ? (
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    {selectedData.images.map((img, idx) => (
+                      <div
+                        key={idx}
+                        onClick={() => setSelectedImage(img)}
+                        className="bg-white border-3 border-black rounded-xl overflow-hidden shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-1 hover:shadow-[9px_9px_0px_0px_rgba(0,0,0,1)] transition-all cursor-pointer group flex flex-col"
+                      >
+                        <div className="w-full h-56 bg-black border-b-3 border-black overflow-hidden relative">
                           <img
-                            src={item.src}
-                            alt={item.title}
+                            src={img.src}
+                            alt={img.title}
                             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                           />
-                          <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                            <span className="bg-white text-black border-2 border-black font-black text-xs px-3 py-1 rounded-lg shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">
-                              🔍 CLICK TO ZOOM
+                          <div className="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <span className="bg-[#FFED47] text-black border-2 border-black font-black text-xs px-3 py-1.5 rounded-lg shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]">
+                              🔍 ZOOM PHOTO
                             </span>
                           </div>
                         </div>
-
-                        <div className="flex justify-between items-start mb-2">
-                          <h4 className="text-lg font-black text-black uppercase leading-tight">{item.title}</h4>
-                          <span className="bg-[#FFED47] text-black border border-black text-[10px] font-extrabold px-2 py-0.5 rounded ml-2 whitespace-nowrap">
-                            {item.subtitle}
+                        <div className="p-4 flex justify-between items-center bg-white">
+                          <h4 className="font-black text-black text-base uppercase">
+                            {img.title}
+                          </h4>
+                          <span className="bg-[#FFED47] text-black border-2 border-black text-xs font-black px-2.5 py-0.5 rounded shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">
+                            {img.tag}
                           </span>
                         </div>
-                        <p className="text-xs font-bold text-gray-700 mb-4 leading-relaxed">
-                          {item.desc}
-                        </p>
                       </div>
+                    ))}
+                  </div>
+                ) : (
+                  /* TAMPILAN 2: GRID 2 KOLOM NEO-BRUTALIST CARDS */
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    {selectedData.items.map((item, idx) => (
+                      <div
+                        key={idx}
+                        className="bg-white border-3 border-black rounded-xl overflow-hidden shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-1 hover:shadow-[9px_9px_0px_0px_rgba(0,0,0,1)] transition-all flex flex-col justify-between"
+                      >
+                        <div>
+                          {/* MINI CARD HEADER BAR */}
+                          <div
+                            className="px-4 py-2 border-b-3 border-black flex items-center justify-between"
+                            style={{ backgroundColor: selectedData.accentColor }}
+                          >
+                            <span
+                              className="text-xs font-black tracking-wider uppercase"
+                              style={{ color: selectedData.badgeColor }}
+                            >
+                              #{String(idx + 1).padStart(2, "0")}
+                            </span>
+                            <span className="bg-white text-black border-2 border-black text-[11px] font-black px-2.5 py-0.5 rounded shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">
+                              {item.subtitle}
+                            </span>
+                          </div>
 
-                      {item.fileUrl && (
-                        <a
-                          href={item.fileUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="bg-[#00FF94] text-black border-2 border-black text-xs font-black px-3 py-1 rounded shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:translate-y-0.5 transition-all text-center block"
-                        >
-                          📄 View Credential
-                        </a>
-                      )}
-                    </div>
-                  ))}
-                </div>
-              )}
+                          {/* PREVIEW GAMBAR / SERTIFIKAT */}
+                          <div
+                            onClick={() =>
+                              setSelectedImage({
+                                src: item.src,
+                                title: item.title,
+                                tag: item.subtitle,
+                              })
+                            }
+                            className="w-full h-48 bg-[#f8f6f0] border-b-3 border-black p-3 overflow-hidden relative cursor-pointer group flex items-center justify-center"
+                          >
+                            <img
+                              src={item.src}
+                              alt={item.title}
+                              className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
+                            />
+                            <div className="absolute inset-0 bg-black/25 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                              <span className="bg-[#FFED47] text-black border-2 border-black font-black text-xs px-3 py-1.5 rounded-lg shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]">
+                                🔍 PREVIEW IMAGE
+                              </span>
+                            </div>
+                          </div>
 
+                          {/* KONTEN TEKS */}
+                          <div className="p-5">
+                            <h4 className="text-lg font-black text-black uppercase leading-snug mb-2">
+                              {item.title}
+                            </h4>
+                            <p className="text-xs font-bold text-gray-700 leading-relaxed">
+                              {item.desc}
+                            </p>
+                          </div>
+                        </div>
+
+                        {/* FOOTER CARD (TECH BADGE & LIVE DEMO / CREDENTIAL) */}
+                        <div className="px-5 pb-5 pt-2 flex flex-wrap items-center justify-between gap-3">
+                          <span className="bg-[#f4efe6] text-black border-2 border-black text-[11px] font-extrabold px-2.5 py-1 rounded">
+                            {item.tech}
+                          </span>
+
+                          {item.fileUrl && (
+                            <a
+                              href={item.fileUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="bg-[#00FF94] text-black border-2 border-black text-xs font-black px-3.5 py-1.5 rounded-lg shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] hover:bg-[#FFED47] hover:translate-y-0.5 transition-all inline-flex items-center gap-1.5"
+                            >
+                              {activeModal === "Certification"
+                                ? "📄 View Credential ↗"
+                                : "🌐 Live Demo ↗"}
+                            </a>
+                          )}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </div>
             </motion.div>
           </motion.div>
         )}
@@ -457,11 +555,11 @@ export default function Projects() {
               </div>
 
               {/* FOOTER INFORMASI FOTO */}
-              <div className="w-full mt-4 flex justify-between items-center border-t-3 border-black pt-3">
-                <h3 className="text-xl md:text-2xl font-black text-black uppercase">
+              <div className="w-full mt-4 flex justify-between items-center border-t-3 border-black pt-3 gap-4">
+                <h3 className="text-lg md:text-xl font-black text-black uppercase">
                   {selectedImage.title}
                 </h3>
-                <span className="bg-[#FFED47] text-black border-2 border-black font-black text-xs px-3 py-1 rounded-lg shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">
+                <span className="bg-[#FFED47] text-black border-2 border-black font-black text-xs px-3 py-1 rounded-lg shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] shrink-0">
                   {selectedImage.tag}
                 </span>
               </div>
@@ -469,7 +567,6 @@ export default function Projects() {
           </motion.div>
         )}
       </AnimatePresence>
-
     </motion.section>
   );
 }
